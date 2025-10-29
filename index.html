@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Character Manager</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="character-list-screen">
+            <header>
+                <button class="icon-button"><i class="fas fa-bars"></i></button>
+                <h1>Moje Postacie</h1>
+                <button class="icon-button"><i class="fas fa-ellipsis-v"></i></button>
+            </header>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Filtruj po imieniu, systemie...">
+            </div>
+            <main>
+                <ul class="character-list">
+                    <!-- Character list will be dynamically populated here -->
+                </ul>
+            </main>
+            <button class="fab">+</button>
+        </div>
+        <div id="character-sheet-screen" style="display: none;">
+            <header>
+                <button class="icon-button"><i class="fas fa-arrow-left"></i></button>
+                <h1></h1> <!-- Character name will be here -->
+                <button class="icon-button"><i class="fas fa-ellipsis-v"></i></button>
+            </header>
+            <main>
+                <div class="character-header">
+                    <img src="" alt=""> <!-- Character avatar will be here -->
+                    <h2></h2> <!-- Character name will be here -->
+                    <p></p> <!-- Class and level will be here -->
+                </div>
+                <div class="attributes">
+                    <div class="attribute">
+                        <span class="attribute-name">Żywność</span>
+                        <span class="attribute-value"></span>
+                    </div>
+                    <div class="attribute">
+                        <span class="attribute-name">Wytrzymałość</span>
+                        <span class="attribute-value"></span>
+                    </div>
+                    <div class="attribute">
+                        <span class="attribute-name">Psychika</span>
+                        <span class="attribute-value"></span>
+                    </div>
+                </div>
+                <nav class="sheet-nav">
+                    <button class="active">Umiejętności</button>
+                    <button>Atrybuty</button>
+                    <button>Ekwipunek</button>
+                    <button>Notatki</button>
+                </nav>
+                <div class="filter-bar">
+                    <input type="text" placeholder="Filtruj umiejętności...">
+                    <button class="icon-button"><i class="fas fa-plus"></i></button>
+                </div>
+                <div class="tags">
+                    <button class="tag active">Wszystkie</button>
+                    <button class="tag">Walka</button>
+                    <button class="tag">Magia</button>
+                    <button class="tag">Społeczne</button>
+                </div>
+                <ul class="skills-list">
+                    <!-- Skills will be dynamically populated here -->
+                </ul>
+            </main>
+            <div class="fab-group">
+                <button class="fab fab-dice"><i class="fas fa-dice"></i></button>
+                <button class="fab fab-delete"><i class="fas fa-trash"></i></button>
+                <button class="fab fab-edit"><i class="fas fa-pen"></i></button>
+            </div>
+        </div>
+        <div id="dice-roller-screen" style="display: none;">
+            <header>
+                <button class="icon-button"><i class="fas fa-times"></i></button>
+                <h1>Rzut Kośćmi</h1>
+                <button class="icon-button"></button>
+            </header>
+            <main>
+                <h2>Wybierz kości</h2>
+                <div class="dice-selection">
+                    <!-- Dice icons will be added here -->
+                </div>
+                <h2>Pula</h2>
+                <div class="dice-pool">
+                    <!-- Selected dice will be added here -->
+                </div>
+                <button class="roll-button">Rzuć!</button>
+                <h2>Wynik</h2>
+                <div class="dice-result">
+                    <!-- Dice results will be shown here -->
+                </div>
+            </main>
+        </div>
+        <div id="create-character-screen" style="display: none;">
+            <header>
+                <button class="icon-button"><i class="fas fa-times"></i></button>
+                <h1>Stwórz nową postać</h1>
+                <button class="icon-button"></button>
+            </header>
+            <main>
+                <form id="create-character-form">
+                    <label for="name">Imię:</label>
+                    <input type="text" id="name" name="name" required>
+                    <label for="class">Klasa:</label>
+                    <input type="text" id="class" name="class" required>
+                    <label for="level">Poziom:</label>
+                    <input type="number" id="level" name="level" required>
+                    <label for="system">System:</label>
+                    <input type="text" id="system" name="system" required>
+                    <label for="avatar">URL Avatara:</label>
+                    <input type="url" id="avatar" name="avatar">
+                    <button type="submit">Stwórz</button>
+                </form>
+            </main>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

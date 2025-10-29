@@ -1,0 +1,404 @@
+:root {
+    --primary-bg: #2c3e50;
+    --secondary-bg: #34495e;
+    --text-color: #ecf0f1;
+    --accent-color: #8e44ad;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--primary-bg);
+    color: var(--text-color);
+}
+
+#app {
+    max-width: 480px;
+    margin: auto;
+    background-color: var(--secondary-bg);
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: var(--primary-bg);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.icon-button {
+    background: none;
+    border: none;
+    color: var(--text-color);
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: var(--primary-bg);
+    padding: 0.5rem 1rem;
+    margin: 1rem;
+    border-radius: 25px;
+}
+
+.search-bar i {
+    margin-right: 0.5rem;
+}
+
+.search-bar input {
+    background: none;
+    border: none;
+    color: var(--text-color);
+    width: 100%;
+    font-size: 1rem;
+}
+
+.search-bar input::placeholder {
+    color: var(--text-color);
+    opacity: 0.7;
+}
+
+.character-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 1rem;
+}
+
+.character-item {
+    display: flex;
+    align-items: center;
+    background-color: var(--primary-bg);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.character-item:hover {
+    background-color: #3a536b;
+}
+
+.character-item img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+.character-info {
+    flex-grow: 1;
+}
+
+.character-info h2 {
+    margin: 0 0 0.25rem;
+    font-size: 1.2rem;
+}
+
+.character-info p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.character-item .fa-chevron-right {
+    font-size: 1.2rem;
+}
+
+.fab {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    border: none;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Character Sheet Screen */
+#character-sheet-screen {
+    padding-bottom: 6rem; /* Make space for FABs */
+}
+
+.character-header {
+    text-align: center;
+    padding: 1rem;
+}
+
+.character-header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+.character-header h2 {
+    margin: 0.5rem 0;
+}
+
+.character-header p {
+    margin: 0;
+    opacity: 0.8;
+}
+
+.attributes {
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem;
+    background-color: var(--primary-bg);
+}
+
+.attribute {
+    text-align: center;
+}
+
+.attribute-name {
+    display: block;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.attribute-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.sheet-nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--primary-bg);
+    padding: 0.5rem 0;
+}
+
+.sheet-nav button {
+    background: none;
+    border: none;
+    color: var(--text-color);
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    font-size: 1rem;
+    opacity: 0.7;
+}
+
+.sheet-nav button.active {
+    opacity: 1;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.filter-bar {
+    display: flex;
+    align-items: center;
+    margin: 1rem;
+}
+
+.filter-bar input {
+    flex-grow: 1;
+    background-color: var(--primary-bg);
+    border: none;
+    padding: 0.8rem;
+    border-radius: 20px;
+    color: var(--text-color);
+    font-size: 1rem;
+}
+
+.tags {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0 1rem 1rem;
+}
+
+.tag {
+    background: none;
+    border: 1px solid var(--text-color);
+    color: var(--text-color);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.tag.active {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 1rem;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    background-color: var(--primary-bg);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+}
+
+.skill-item h3 {
+    flex-grow: 1;
+    margin: 0;
+}
+
+.skill-tags {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.skill-tags .tag {
+    font-size: 0.8rem;
+    padding: 0.2rem 0.5rem;
+}
+
+#character-sheet-screen {
+    position: relative;
+    padding-bottom: 6rem;
+}
+
+.fab-group {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 1rem;
+}
+
+.fab {
+    z-index: 1001;
+}
+
+.fab-delete {
+    background-color: #c0392b;
+}
+
+.fab-edit {
+    background-color: #2980b9;
+}
+
+/* Dice Roller Screen */
+#dice-roller-screen main {
+    padding: 1rem;
+}
+
+#dice-roller-screen h2 {
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.dice-selection, .dice-pool {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--primary-bg);
+    border-radius: 10px;
+    min-height: 50px;
+}
+
+.roll-button {
+    width: 100%;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--text-color);
+    background-color: var(--accent-color);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.dice-result {
+    padding: 1rem;
+    margin-top: 1rem;
+    background-color: var(--primary-bg);
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.dice-button {
+    background-color: var(--secondary-bg);
+    border: 1px solid var(--primary-bg);
+    color: var(--text-color);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.dice-result-item {
+    background-color: var(--secondary-bg);
+    padding: 0.5rem;
+    border-radius: 5px;
+    min-width: 30px;
+    text-align: center;
+}
+
+.dice-result-total {
+    width: 100%;
+    margin-top: 1rem;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.fab-dice {
+    background-color: #16a085;
+}
+
+/* Create Character Screen */
+#create-character-screen main {
+    padding: 1rem;
+}
+
+#create-character-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#create-character-form label {
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+#create-character-form input {
+    background-color: var(--primary-bg);
+    border: 1px solid var(--secondary-bg);
+    border-radius: 5px;
+    padding: 0.8rem;
+    color: var(--text-color);
+    font-size: 1rem;
+}
+
+#create-character-form button {
+    padding: 1rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--text-color);
+    background-color: var(--accent-color);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 1rem;
+}
